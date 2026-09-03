@@ -1,2 +1,2 @@
 # ai-performance-engineering
-This repo is build for self learning to enhance the performance engineering skill in AI
+This repo is build for learning to enhance the performance engineering skill in AI
