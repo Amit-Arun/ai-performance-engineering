@@ -1,0 +1,37 @@
+About the job
+In most instances, this position requires in-person interviews as part of the hiring process.
+
+Minimum qualifications:
+
+Bachelor’s degree or equivalent practical experience.
+8 years of experience with software engineering, Machine Learning Infrastructure, Computer Architecture, GPU Programming, Distributed Computing, C++, Python.
+7 years of experience leading technical project strategy, ML design, and end-to-end Machine Learning (e.g., model deployment, model evaluation, data processing, debugging).
+5 years of experience with one or more of the following: Speech/audio (e.g., technology duplicating and responding to the human voice), reinforcement learning (e.g., sequential decision making), ML infrastructure, or specialization in another ML field.
+Experience designing and operating distributed computing systems for large - scale AI/ML workloads.
+Experience in low-level programming for hardware interaction or performance optimization of AI/ML models.
+
+Preferred qualifications:
+
+Experience with the Machine Learning infrastructure and frameworks. and Hands-on experience with Graphics Processing Unit (GPU) or TPU performance analysis.
+Experience in open-source software development, including experience in releasing and supporting open-source projects and experience in building agentic workflows for performance debugging and optimization. Ability to generate ideas and resolve ambiguity.
+Hands-on experience with ML frameworks such as JAX, and PyTorch and experience with ML Inference frameworks such as vLLM, SG Lang, Pathways.
+Passion for building infrastructure to improve performance of ML systems and applications.
+CUDA, Performance Optimization, GPU Programming, Generative AI Agent.
+
+About the jobGoogle Cloud's software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. We're looking for engineers who bring fresh ideas from all areas, including information retrieval, distributed computing, large-scale system design, networking and data storage, security, artificial intelligence, natural language processing, UI design and mobile; the list goes on and is growing every day. As a software engineer, you will work on a specific project critical to Google Cloud's needs with opportunities to switch teams and projects as you and our fast-paced business grow and evolve. You will anticipate our customer needs and be empowered to act like an owner, take action and innovate. We need our engineers to be versatile, display leadership qualities and be enthusiastic to take on new problems across the full-stack as we continue to push technology forward.
+
+Our team is part of the Core ML organization which is the central machine learning organization that provides ML software tools and hardware infrastructure to all the Google product areas and is driving Machine Learning (ML) excellence for Google and the world. From ML frameworks to performance debugging and tooling, from ML efficiency to applied ML, our team is involved in various aspects of AI and infrastructure that is pushing the ML frontier across all of Google. The tooling and engagements provided by our team are often key drivers for several high impact landings. We're centrally located within the fast evolving ML landscape, to serve high impact opportunities both within Alphabet (e.g., LLMs, guiding TPU chip co-design) and cross-industry (e.g., supporting new frameworks and chips to run in different Cloud environments)
+
+The AI and Infrastructure team is redefining what’s possible. We empower Google customers with breakthrough capabilities and insights by delivering AI and Infrastructure at unparalleled scale, efficiency, reliability and velocity. Our customers include Googlers, Google Cloud customers, and billions of Google users worldwide.
+
+We're the driving force behind Google's groundbreaking innovations, empowering the development of our cutting-edge AI models, delivering unparalleled computing power to global services, and providing the essential platforms that enable developers to build the future. From software to hardware our teams are shaping the future of world-leading hyperscale computing, with key teams working on the development of our TPUs, Vertex AI for Google Cloud, Google Global Networking, Data Center operations, systems research, and much more.
+
+Responsibilities
+
+Develop an intuitive understanding of various parts of Google’s ML training and serving stack with deep introspection across Frameworks (e.g., JAX, PyTorch), XLA and runtime stack.
+Identify opportunities to improve the efficiency of the ML workloads through insightful performance debugging for workloads and custom kernels and build solutions to deliver those improvements.
+Partner with other teams that own various parts of the ML stack to understand performance optimization use cases. Work with Open-Source Software (OSS) ML inference frameworks such as TorchTPU, Virtual Large Language Model (vLLM), SGLang to provide insights into performance bottlenecks.
+Develop agentic workflows for performance debugging and optimization, Tensor Processing Unit (TPU) kernel authoring and provide technical and strategic leadership and mentorship to a growing site. Steer strategic direction for various projects.
+
+
+Google is proud to be an equal opportunity workplace and is an affirmative action employer. We are committed to equal employment opportunity regardless of race, color, ancestry, religion, sex, national origin, sexual orientation, age, citizenship, marital status, disability, gender identity or Veteran status. We also consider qualified applicants regardless of criminal histories, consistent with legal requirements. See also Google's EEO Policy and EEO is the Law. If you have a disability or special need that requires accommodation, please let us know by completing our Accommodations for Applicants form .
