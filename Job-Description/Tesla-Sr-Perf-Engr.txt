@@ -1,0 +1,47 @@
+About the job
+What To Expect
+The Performance Engineering team delivers a seamless digital experience to Tesla's customers, employees, suppliers, and robots by proactively optimizing systems & applications to handle varying workloads. This team ensures the delivery of highly performant applications with end-to-end automated scalability and load tests with detailed metric analysis. The team is also responsible for code analysis using instrumentation/profiling and other observability toolsets as well as detecting/resolving performance regressions as well as evangelizing best practices to enhance application performance. In this role, you will work on ensuring that applications and systems perform optimally, especially under heavy load or high traffic scenarios. This role involves optimizing performance, identifying bottlenecks, and providing guidance on system architecture and design to maintain optimal performance under varying loads.
+
+What You'll Do
+
+Lead end-to-end system benchmarking across compute, storage, and network layers designing and executing rigorous test plans covering CPU performance, memory throughput, drive characterization (random read/write, sequential streaming, mixed I/O patterns), and NVMe/SSD workload profiling to establish performance baselines and identify hardware-level bottlenecks
+Design and execute multi-dimensional performance test suites, combining storage stress testing, endurance runs, scalability tests, and regression benchmarks to validate platform readiness across diverse workload profiles and real-world usage patterns
+Conduct full-stack performance analysis, correlating system-level indicators, CPU utilization, memory pressure, storage I/O wait, and network saturation with platform-layer symptoms to identify root causes such as hardware contention, misconfigured subsystems, or inefficient workload placement
+Profile and diagnose performance bottlenecks at every layer from filesystem behavior and block-layer I/O to kernel scheduler decisions, hardware queue depths, and memory subsystem behavior producing actionable root cause analysis backed by measurable evidence
+Run regression, stress, endurance, and scalability tests across compute and storage platforms; define performance SLOs and integrate automated benchmark gates into CI/CD pipelines to catch regressions early and shift performance validation left in the SDLC
+Lead root cause analysis (RCA) and incident resolution, investigate performance degradations, correlate system-level indicators (high %iowait, CPU saturation, memory contention, hardware bottlenecks), produce post-mortems, and drive cross-layer fixes with measurable outcomes
+Drive holistic performance optimization, tune Linux kernel parameters, I/O schedulers, filesystem mount options, and storage subsystems; validate hardware configurations (SSD/NVMe adoption, RAID tuning, multi-queue support); and confirm every improvement with measurable gains in throughput, latency, and resource efficiency
+Drive capacity planning and automation, automate monitoring, alerting, and benchmarking workflows; build data-driven capacity models based on benchmark results; and collaborate with infrastructure, storage, and hardware teams to proactively address performance risks before they reach production
+
+
+What You'll Bring
+
+5+ years of hands-on experience in Linux kernel and storage performance engineering, with strong knowledge of operating system internals, storage subsystems, cloud/container storage, and distributed filesystems
+5+ years of experience in advanced performance profiling, tracing, benchmarking, and automation across applications, databases, and infrastructure
+4+ years of proven end-to-end ownership of production performance from detection and root cause analysis through optimization and long-term prevention preferably in high-scale, high-throughput environments (cloud platforms, databases, or HPC systems)
+Strong expertise in filesystem and storage optimization, selecting and tuning filesystems (XFS, ext4, Btrfs, ZFS), mount options, caching strategies, and writeback behavior
+Excellent analytical thinking, problem-solving, and communication skills; proven ability to collaborate cross-functionally with developers, DBAs, infrastructure, and hardware teams in a fast-paced, innovative environment
+
+
+Benefits
+Along with competitive pay, as a full-time Tesla employee, you are eligible for the following benefits at day 1 of hire:
+ Medical plans > plan options with $0 payroll deduction
+ Family-building, fertility, adoption and surrogacy benefits
+ Dental (including orthodontic coverage) and vision plans, both have options with a $0 paycheck contribution
+ Company Paid (Health Savings Accounts) HSA Contribution when enrolled in the High-Deductible medical plan with HSA
+ Healthcare and Dependent Care Flexible Spending Accounts (FSA)
+ 401(k) with employer match, Employee Stock Purchase Plans, and other financial benefits
+ Company paid Basic Life, AD&D
+ Short-term and long-term disability insurance (90 day waiting period)
+ Employee Assistance Program
+ Sick and Vacation time (Flex time for salary positions, Accrued hours for Hourly positions), and Paid Holidays
+ Back-up childcare and parenting support resources
+ Voluntary benefits to include: critical illness, hospital indemnity, accident insurance, theft & legal services, and pet insurance
+ Weight Loss and Tobacco Cessation Programs
+ Tesla Babies program
+ Commuter benefits
+ Employee discounts and perks program
+ Earned Wage Access: Real-time pay access paid daily, subject to eligibility and schedule (applicable for below Sr. Managers levels)
+
+
+, Tesla
